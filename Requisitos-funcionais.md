@@ -4,7 +4,7 @@
 - [ ] **RF02 — Consultar livros:** Permitir pesquisar livros por título, autor, ISBN (respeitando a regex de validação do ISBN) ou categoria, exibindo os dados e a disponibilidade dos exemplares.
 - [ ] **RF03 — Editar livros:** Permitir atualizar os dados dos livros cadastrados, validando os campos obrigatórios e preservando o histórico de empréstimos. As alterações nos dados de um livro devem ser refletidas nos empréstimos associados a ele.
 - [ ] **RF04 — Remover ou inativar livros:** Permitir remover ou inativar livros, impedindo novos empréstimos sem excluir os registros históricos existentes.
-- [ ] **RF19 --- Livros inativos ou removidos com empréstimos vigentes:** Permitir inativar/remover o livro com a ressalva de que o empréstimo fica com o status_atual como PERDIDO. Essa decisão deve ser informada ao bibliotecário antes de efetuar a inativação do livro. 
+- [ ] **RF19 — Livros arquivados com empréstimos vigentes:** Ao arquivar um livro, os empréstimos em andamento não são alterados: seguem o fluxo normal (renovação, devolução e atraso) e podem ser devolvidos normalmente. O arquivamento bloqueia apenas novos empréstimos e retira o livro do catálogo, preservando o histórico. O bibliotecário deve ser informado, antes de confirmar o arquivamento, de quantos empréstimos ainda estão ativos para aquele livro.
 
 ## 2\. Gerenciamento de leitores
 
